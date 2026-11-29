@@ -19,16 +19,15 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![](../assets/images/Alaska-project.png)
 
-**[Sample Project](sample-project.md)**
+**[Alaskan Salmon Run Mining/Refining Risk](MiningRiskinAlaska.md)**
 
-[YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
-and what you found or built.]
+Using Alaskan Digital Elevation Models, salmon run habitat info, heavy metal mine locations and oil refinery data, Alicen Civilikas and I calculated miles of salmon habitat that could potentially be impacted by spill scenarios. 
 
-`[TOOL 1]` `[TOOL 2]` `[TOOL 3]`
+`[Hillshade Slope]` `[Buffer]` `[Intersect]`
 
-[View Project →](sample-project.md){ .md-button }
+[View Project →](MiningRiskinAlaska.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
