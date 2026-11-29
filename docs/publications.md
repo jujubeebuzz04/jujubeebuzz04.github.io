@@ -13,33 +13,23 @@ CHECKLIST FOR THIS PAGE:
 
 # Publications
 
-## Journal Articles
-
-1. [YOUR NAME], [CO-AUTHOR NAME], and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-2. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-3. [YOUR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
 ---
 
 ## Conference Papers & Presentations
 
-1. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
-
-2. [YOUR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
+1. Julia Kaiser (2026). "Assessing Soil Compaction in Relation to Health and Survivorship of Street Trees in Holyoke, MA." *ClarkFest*, Worcester, MA, USA.
 
 ---
 
 ## Theses
 
-- [YOUR NAME] ([YEAR]). *[Your thesis title]*. [Degree type] thesis. [University Name].
+- Julia Kaiser (2026). *Assessing Soil Compaction in Relation to Health and Survivorship of Street Trees in Holyoke, MA*. BS Environmental Science Honors thesis. Clark University.
 
 ---
 
 ## Reports & Technical Documents
 
-- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
+- Andrews, J., et al. (2024). *HERO 2024 Stakeholder Report*. Clark University. (https://cdn.clarku.edu/hero-program/wp-content/uploads/sites/110/2024-stakeholder-report.pdf?_gl=1*11v48wp*_gcl_au*MTMwNTQzNzA0LjE3OTI3ODk5MjMuMjQzNjU1MzczLjE3OTU5MjUyNDEuMTc5NTkyNTI1Ni44MDU2NTg4MDIuMTc5NTkyNTI0MS4xNzk1OTI1MjU2)
 
 ---
 
