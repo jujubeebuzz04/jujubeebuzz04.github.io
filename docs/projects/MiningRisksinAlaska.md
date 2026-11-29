@@ -64,4 +64,9 @@ Alaska is home to some of the longest salmon runs and freshwater breeding ground
 - Using a 20 mile contamination zone suggested by the Ground Truth Alaska, that contamination zone could be as great as 27,375 miles of salmon habitat. 
 
 ---
+## Maps
 
+Oil Refinery Risk
+![Processing Steps](../assets/images/Alaska-Project.png)
+Heavy Metal Mining Risk
+![Processing Steps](../assets/images/MiningContBuff.png)
