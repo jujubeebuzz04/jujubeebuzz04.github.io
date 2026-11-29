@@ -25,8 +25,11 @@ Feel free to reach out through any of the channels below.
 | :material-email: **Email** | [jujukaiser25@gmail.com](mailto:jujukaiser25@gmail.com) |
 | :fontawesome-brands-github: **GitHub** | [github.com/jujubeebuzz04](https://github.com/jujubeebuzz04) |
 | :fontawesome-brands-linkedin: **LinkedIn** | [linkedin.com/in/Julia-Kaiser](https://linkedin.com/in/Julia-Kaiser) |
-| :material-school: **ResearchGate** | [researchgate.net/profile/Julia-Kaiser] (https://www.researchgate.net/profile/Julia-Kaiser) |
+| :material-school: **ResearchGate** | [researchgate.net/profile/Julia-Kaiser][def] |
 
 ---
 
 [Download Resume :material-download:](assets/Julia-Resume.pdf){ .md-button .md-button--primary }
+
+
+[def]: https://www.researchgate.net/profile/Julia-Kaiser-21?
