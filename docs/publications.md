@@ -29,7 +29,9 @@ CHECKLIST FOR THIS PAGE:
 
 ## Reports & Technical Documents
 
-- Andrews, J., et al. (2024). *HERO 2024 Stakeholder Report*. Clark University. (https://cdn.clarku.edu/hero-program/wp-content/uploads/sites/110/2024-stakeholder-report.pdf?_gl=1*11v48wp*_gcl_au*MTMwNTQzNzA0LjE3OTI3ODk5MjMuMjQzNjU1MzczLjE3OTU5MjUyNDEuMTc5NTkyNTI1Ni44MDU2NTg4MDIuMTc5NTkyNTI0MS4xNzk1OTI1MjU2)
+- Andrews, J., et al. (2024). *HERO 2024 Stakeholder Report*. Clark University. | [stakeholder link][def] |
+
+[def]: https://cdn.clarku.edu/hero-program/wp-content/uploads/sites/110/2024-stakeholder-report.pdf?_gl=1*11v48wp*_gcl_au*MTMwNTQzNzA0LjE3OTI3ODk5MjMuMjQzNjU1MzczLjE3OTU5MjUyNDEuMTc5NTkyNTI1Ni44MDU2NTg4MDIuMTc5NTkyNTI0MS4xNzk1OTI1MjU2)
 
 ---
 
