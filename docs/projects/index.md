@@ -31,6 +31,18 @@ Using Alaskan Digital Elevation Models, salmon run habitat info, heavy metal min
 </div>
 
 <div class="project-card" markdown>
+![](../assets/images/Venedigergruppe.png)
+
+**[Deglaciation in Venedigergruppe, Österreich](VenedigergruppeGlacialLoss.md)**
+
+Using remotely sensed data from Google Earth Engine and a self-trained Random Forest hard classifier, I tracked the rate of deglaciation on the Venedigergruppe glacial range from 1985 - 2025. 
+
+`[Random Forest Hard Classification]` `[Google Earth Engine]` `[StoryMap]`
+
+[View Project →](VenedigergruppeGlacialLoss.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![](../assets/images/placeholder-notebook.png)
 
 **[Sample Notebook](sample-notebook.ipynb)**
