@@ -48,6 +48,7 @@ Using Google Earth Engine's Landsat imagery, we compared Normalized Difference S
 ---
 ## Map
 
+Glacial Change in Venedigergruppe from 1985-2025
 ![Processing Steps](../assets/images/85-25Change.png)
 
 ---
