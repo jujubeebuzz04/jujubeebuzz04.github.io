@@ -1,16 +1,14 @@
-# Geospatial Portfolio Template
+# Julia Kaiser's Geospatial Portfolio 
 
-A ready-to-use portfolio website template for geospatial professionals — GIS analysts, remote
-sensing specialists, spatial data scientists, and GeoAI practitioners. Built with
-[MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/).
+This portfolio has been created to display some of the geospatial analysis, mapping, and community outreach I have initiated and participated in throughout my Geographic Information Science studies and career. 
 
-Build a fully responsive personalized portfolio website - no Git or coding expertise required.
+This is the repository for my protfolio website. It is hosted at https://jujubeebuzz04.github.io/
 
-**[LIVE PORTFOLIO](https://spatialthoughts.github.io/)**
+This website is buit using:
 
-This template is part of our [Building Your Geospatial Portfolio Website](https://courses.spatialthoughts.com/geospatial-portfolio-workshop.html) workshop. Visit the workshop page for step-by-step instructions.
-
-![](portfolio.png)
+* MKDocs
+* GitHub Pages
+* GitHub Actions
 
 ## License
 

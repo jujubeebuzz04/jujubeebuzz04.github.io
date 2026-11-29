@@ -1,17 +1,9 @@
-# ============================================================
-# PORTFOLIO CONFIGURATION
-# This file is in the YAML format and is very sensitive to 
-# spaces. Ensure to match the indentation level and spacing
-# of new items with existing ones
 
-# Edit all lines marked [YOUR ...] to customize your site
-# ============================================================
-
-site_name: "[YOUR NAME] - Geospatial Portfolio"
-site_description: "Portfolio of [YOUR NAME] — GIS, Remote Sensing, and Spatial Data Science"
-site_author: "[YOUR NAME]"
+site_name: "Julia Kaiser - Geospatial Portfolio"
+site_description: "Portfolio of Julia Kaiser — GIS, Remote Sensing, and Spatial Data Science"
+site_author: "Julia Kaiser"
 # After your site is live, uncomment and set this to your actual GitHub Pages URL:
-#site_url: "https://your-username.github.io/your-repo-name"
+#site_url: "https://jujubeebuzz04.github.io/jujubeebuzz04.github.io"
 
 theme:
   name: material
@@ -59,16 +51,16 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-copyright: "Copyright &copy; [YOUR NAME]"
+copyright: "Copyright &copy; Julia Kaiser"
 
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/[YOUR-GITHUB-USERNAME]
+      link: https://github.com/jujubeebuzz04
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]
+      link: https://linkedin.com/in/julia-kaiser
     - icon: material/email
-      link: mailto:[YOUR-EMAIL-ADDRESS]
+      link: mailto:jujukaiser25@gmail.com
 
 
 plugins:
