@@ -32,6 +32,7 @@ HERO is a Clark led undergraduate research organization that works alongside the
 | NVIVO | Coding Interviews |
 
 ---
+
 ## Key Findings
 
 - Holyoke had a survivorship of (72%) and Chelsea (65.4%)
