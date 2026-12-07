@@ -16,7 +16,7 @@
    rgba(323, 244, 248, 0.82) 0%,
   rgba(240, 247, 255, 0.82) 50%,
    rgba(232, 240, 254, 0.82) 100%),
-   url(../images/mountains.png) center / cover no-repeat:
+   url('../images/mountains.png') center / cover no-repeat;
   border-radius: 8px;
 }
 
