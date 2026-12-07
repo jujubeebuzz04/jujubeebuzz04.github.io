@@ -20,7 +20,7 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="hero">
   <img src="assets/images/profile.png" alt="Julia Kaiser" class="profile-photo">
-  <h1><strong>Julia Kaiser</h1>
+  <h1><strong>Julia Kaiser</strong></h1>
   <p><strong>Clark Facilities GIS Intern</strong></p>
   <p><em>Soil Sensing from the Sky | GIS | Remote Sensing | R</em></p>
 </div>
