@@ -51,7 +51,9 @@ the US Forest Service.
 ---
 ## Maps
 
+Study Area
 ![Study Area](../assets/images/thesisstudarea.png)
+Compaction by Neighborhood
 ![Compaction by Neighborhood](../assets/images/CompactionNeighborhoods.png)
 
 ---

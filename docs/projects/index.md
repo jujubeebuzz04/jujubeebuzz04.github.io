@@ -54,4 +54,15 @@ My undergraduate thesis using data I collected in the field during the fall seme
 [View Project →](thesis.md){ .md-button }
 </div>
 
+<div class="project-card" markdown>
+![](../assets/images/Holyoke.png)
+
+**[Holyoke Cooling Capacity](https://storymaps.arcgis.com/stories/115396a9f06a456199ffb6d26703cfbf)**
+
+Using remote sensed land surface temperatures and the InVEST cooling capacity modeling tool by the Natural Capital Project, we seeked to find out what the variation in cooling capacity across Holyoke is and which areas are most in need of heat mitigation efforts.
+
+`[StoryMap]` `[Google Earth Engine]` `[ArcGIS]`
+
+[View Project →](https://storymaps.arcgis.com/stories/115396a9f06a456199ffb6d26703cfbf){ .md-button }
+
 </div>
