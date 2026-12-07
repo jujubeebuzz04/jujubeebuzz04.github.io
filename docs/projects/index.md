@@ -43,6 +43,18 @@ Using remotely sensed data from Google Earth Engine and a self-trained Random Fo
 </div>
 
 <div class="project-card" markdown>
+![](../assets/images/Thesisposter.png.png)
+
+**[Assessing Soil Compaction in Relation to Health and Survivorship of Street Trees in Holyoke, MA](thesis.md)**
+
+My undergraduate thesis using data I collected in the field during the fall semester of 2025 and tree health/site data collected through the Clark Human Environment Regional Observatory from 2017-2024.
+
+`[FieldMaps]` `[R]` `[ArcGIS]`
+
+[View Project →](thesis.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![](../assets/images/placeholder-notebook.png)
 
 **[Sample Notebook](sample-notebook.ipynb)**
