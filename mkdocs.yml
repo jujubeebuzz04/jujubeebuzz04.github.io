@@ -3,7 +3,7 @@ site_name: "Julia Kaiser - Geospatial Portfolio"
 site_description: "Portfolio of Julia Kaiser — GIS, Remote Sensing, and Spatial Data Science"
 site_author: "Julia Kaiser"
 # After your site is live, uncomment and set this to your actual GitHub Pages URL:
-#site_url: "https://jujubeebuzz04.github.io/jujubeebuzz04.github.io"
+site_url: "https://jujubeebuzz04.github.io/jujubeebuzz04.github.io"
 
 theme:
   name: material
@@ -18,14 +18,14 @@ theme:
     # Available colors: red, pink, purple, deep purple, indigo, blue, light blue,
     # cyan, teal, green, light green, lime, yellow, amber, orange, deep orange
     - scheme: default            # Light mode
-      primary: indigo
-      accent: blue
+      primary: light green
+      accent: lime
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate              # Dark mode
-      primary: indigo
-      accent: blue
+      primary: light green
+      accent: lime
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -70,8 +70,7 @@ plugins:
 
 nav:
   - Home: index.md
-  - Projects:
-    - "All Projects": projects/index.md
+  - Projects: projects/index.md
     # HOW TO ADD A NEW PROJECT:
     # 1. Copy docs/projects/sample-project.md to docs/projects/your-project-name.md
     #    (or drop an .ipynb file into docs/projects/ for a Jupyter notebook project)
