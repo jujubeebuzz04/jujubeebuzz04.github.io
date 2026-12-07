@@ -33,10 +33,9 @@ CHECKLIST FOR THIS PAGE:
 <div class="about-text" markdown>
 
 
-I am a geospatial data scientist with a background in Urban Forestry, remote sensing and machine learning.
+I am a geospatial data scientist with a background in Urban Forestry, soil testing, remote sensing and machine learning.
 I work on extracting actionable insights from satellite imagery and large spatial datasets
-using R, Google Earth Engine, open-source GIS tools, and ESRI products. I am passionate about applying
-GeoAI techniques to real-world challenges in land use mapping, climate monitoring, and urban
+using R, Google Earth Engine, open-source GIS tools, and ESRI products. I am passionate about applying my skills to real-world challenges in land use mapping, climate monitoring, and urban
 planning. I am currently seeking opportunities in Sustainable Agriculture in Austria.
 
 </div>
