@@ -80,4 +80,17 @@ An investigation into Massachusettes' urban tree planting initiatives that seek 
 [View Project →](HERO.md){ .md-button }
 
 </div>
+
+<div class="project-card" markdown>
+![](../assets/images/CurtisPond.png)
+
+**[Water and Soil Quality in Relation to Runoff from Urban, Agricultural and Livestock Land Use](AgricultureRunoff.md)**
+
+Self directed research establishing soil and water differences across three different ponds with differing land use in Worcester Country, Massachusetts. 
+
+`[ArcGIS]` `[Excel]` `[Field Methods]` 
+
+[View Project →](AgricultureRunoff.md){ .md-button }
+
 </div>
+
