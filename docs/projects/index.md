@@ -78,4 +78,6 @@ An investigation into Massachusettes' urban tree planting initiatives that seek 
 `[FieldMaps]` `[R]` `[ArcGIS]` `[NVIVO]`
 
 [View Project →](HERO.md){ .md-button }
+
+</div>
 </div>
