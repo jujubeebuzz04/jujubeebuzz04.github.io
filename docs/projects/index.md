@@ -66,3 +66,5 @@ Using remote sensed land surface temperatures and the InVEST cooling capacity mo
 [View Project →](https://storymaps.arcgis.com/stories/115396a9f06a456199ffb6d26703cfbf){ .md-button }
 
 </div>
+
+</div>
