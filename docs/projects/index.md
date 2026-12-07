@@ -68,3 +68,14 @@ Using remote sensed land surface temperatures and the InVEST cooling capacity mo
 
 </div>
 
+<div class="project-card" markdown>
+![](../assets/images/arboretum.png)
+
+**[2024 Human Environment Regional Observatory (HERO)](HERO.md)**
+
+An investigation into Massachusettes' urban tree planting initiatives that seek to ensure environmental justice amidst increasing urban heat islands. 
+
+`[FieldMaps]` `[R]` `[ArcGIS]` `[NVIVO]`
+
+[View Project →](HERO.md){ .md-button }
+</div>
