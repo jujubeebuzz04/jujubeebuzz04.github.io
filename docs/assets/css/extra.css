@@ -79,7 +79,8 @@
   width: 0.9rem;
   height: 0.9rem;
   border-radius: 50%;
-  background-color: var(--md-primary-fg-color);
+  background-color: linear-gradient(135deg),
+   url('../images/hero-image.png') center / cover no-repeat;
   border: 2px solid var(--md-default-bg-color);
 }
 
