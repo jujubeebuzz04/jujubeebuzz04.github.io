@@ -43,7 +43,7 @@ Using remotely sensed data from Google Earth Engine and a self-trained Random Fo
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/Thesisposter.png.png)
+![](../assets/images/Thesisposter.png)
 
 **[Assessing Soil Compaction in Relation to Health and Survivorship of Street Trees in Holyoke, MA](thesis.md)**
 
@@ -52,19 +52,6 @@ My undergraduate thesis using data I collected in the field during the fall seme
 `[FieldMaps]` `[R]` `[ArcGIS]`
 
 [View Project →](thesis.md){ .md-button }
-</div>
-
-<div class="project-card" markdown>
-![](../assets/images/placeholder-notebook.png)
-
-**[Sample Notebook](sample-notebook.ipynb)**
-
-[YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
-and what you found or built.]
-
-`Python` `pandas` `Folium`
-
-[View Project →](sample-notebook.ipynb){ .md-button }
 </div>
 
 </div>
