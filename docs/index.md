@@ -66,7 +66,7 @@ planning. I am currently seeking opportunities in Sustainable Agriculture in Aus
     - QGIS, ArcGIS Pro, Google Earth Engine
     - GDAL / DBeaver / SQL
     - Multispectral and SAR image analysis
-    - Cloud Native Geospatial (COG and Zarr)
+    - Cloud Native Geospatial 
 
 -   :material-code-braces:{ .lg .middle } **Programming**
 
@@ -90,7 +90,7 @@ planning. I am currently seeking opportunities in Sustainable Agriculture in Aus
 
     - MapLibre GL JS
     - Cloud storage - Google Cloud Storage
-    - Data formats — GeoTIFF, GeoParquet
+    - Data formats — GeoTIFF
 
 -   :material-database:{ .lg .middle } **Data & Cloud**
 
@@ -98,7 +98,7 @@ planning. I am currently seeking opportunities in Sustainable Agriculture in Aus
 
     - PostgreSQL + PostGIS
     - Cloud storage: Google Cloud Storage
-    - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
+    - Data formats: GeoJSON, GeoTIFF, Shapefile, GeoParquet, CSV
 
 </div>
 
