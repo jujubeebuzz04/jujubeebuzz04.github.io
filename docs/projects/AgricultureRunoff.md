@@ -39,8 +39,11 @@ We developed a hypothesis based off of previous research  that if ponds that wer
 
 ## Site Maps
 
-[Urban](../assets/images/Curtis.png)
-[Livestock](../assets/images/Cooks.png)
+Urban (Curtis Pond)
+![Urban](../assets/images/Curtis.png)
+Livestock (Cooks Pond)
+![Livestock](../assets/images/Cooks.png)
+Agricultural (Rocky Pond)
 [Agricultural](../assets/images/RockyPond.png)
 
 ---
